@@ -1,6 +1,6 @@
 # Fern & Fable woodworking plans: facts
 
-115 digital PDF plans sold on Etsy (https://www.etsy.com/shop/fernfableau). No physical item is shipped. Prices are on Etsy.
+119 digital PDF plans sold on Etsy (https://www.etsy.com/shop/fernfableau). No physical item is shipped. Prices are on Etsy.
 Every plan has separate US, Australian, UK and European editions with cut lists for local timber. Product pictures are AI renderings of the finished designs.
 
 ## DIY record storage plans
@@ -457,6 +457,16 @@ Build a set of three wooden nest boxes, each with a different hole. Two have a p
 - Australian edition: 184, 140 and 64 × 19 pine. Holes 29, 51 and 64 mm, and box 3 is taller
 - UK edition: 194 and 144 × 20.5 and 69 × 18 planed timber. Holes 25, 32 and 45 mm
 - Good to know: The boxes are pictured together as a set, but in the garden they should hang apart. The plan covers where to hang them and when to clean them.
+
+### Hanging Bird Feeder with Post
+A small wooden bird feeder with a roof, and the post and arm to hang it from. The feeder is a tray, two end walls, two clear sheets and a loose roof. Slide the roof up the cord, pour in the seed and let it down again. You can see from the window when it needs filling.
+- Page: https://merlinwerlin.github.io/fernandfable-plans/plans/bird-feeder/
+- Buy: https://www.etsy.com/listing/4650697377
+- Size: Feeder length × width × height: US 14-1/2 × 11-1/8 × 12-5/16 in · AU 368 × 283 × 311 mm · UK 371 × 283 × 314 mm · EU, DE 366 × 283 × 308 mm
+- Skill: Beginner. Sawing, drilling and screws.
+- Australian edition: 235 × 19 mm pine and a 90 × 90 mm post
+- UK edition: 219 × 20.5 mm board and a 75 × 75 mm post
+- Good to know: Bird groups don't all agree with feeders like this one. In the UK the RSPB advises against feeders with trays. In the US Project FeederWatch advises against wooden feeders, because wood is hard to wash thoroughly. BirdLife Australia does not encourage feeding wild birds, and in Western Australia feeding native birds needs a licence. In Germany NABU prefers tube feeders. If you use one, take it apart and wash it often. It does not keep squirrels out. The Etsy listing has the full advice.
 
 ### Bird Feeding Table
 Build a roofed bird feeding table on a single post: a square tray with a low lip and drain gaps, a 45° roof on four corner posts, and a cross-foot base, so it stands on a lawn or patio with no concrete. It takes one post, a few lengths of square timber and some thin boards: an afternoon's work.
@@ -915,13 +925,15 @@ Build a modern side table from one half sheet of birch plywood. Two identical pl
 - Australian edition: A 1220 × 1220 mm half sheet of 18 mm birch plywood
 - UK edition: A 1220 × 1220 mm half sheet of 18 mm birch plywood
 
-### Honeycomb Wall Shelves
-Build a set of five honeycomb wall shelves: hexagon frames with neat 30° mitred corners, hung together in a cluster on your wall.
-- Page: https://merlinwerlin.github.io/fernandfable-plans/plans/honeycomb-wall-shelves/
-- Buy: https://www.etsy.com/listing/4638177445
-- Skill: Beginner. A sliding mitre saw (or a circular saw and a speed square), a drill, a band clamp, 2 small clamps and a brad nailer (or a hammer and a nail set).
-- Australian edition: 140 × 19 and 42 × 19 dressed pine
-- UK edition: 18 × 144 and 18 × 44 PAR softwood
+### Wood Slat Sunset Wall Art
+A warm sunset over two hills, made from fifteen plain wooden slats and three small tins of stain.
+- Page: https://merlinwerlin.github.io/fernandfable-plans/plans/slat-sunset-art/
+- Buy: https://www.etsy.com/listing/4650690182
+- Size: Width × height × depth: US 31-1/4 × 23-1/2 × 1-1/2 in · AU 798 × 590 × 38 mm · UK 828 × 590 × 36 mm · EU, DE 828 × 590 × 38 mm
+- Skill: Beginner. Sawing to length, drawing, staining and screws.
+- Australian edition: 42 × 19 mm pine
+- UK edition: 44 × 18 mm planed softwood
+- Good to know: Not a one-hour project: the stains need time to dry. Nothing needs printing, because the hills are drawn from a table. The plan shows how to fix it to a stud, to plasterboard and to brick.
 
 ### Dollhouse Bookshelf
 Build a little house for books: a house-shaped bookshelf for a child's room, with three floors of rooms, a split attic under a pointed roof and a tiny chimney.
@@ -980,6 +992,38 @@ Four spare seats for when people come over, packed into one small stack the rest
 - Australian edition: 89 × 19 and 64 × 19 DAR pine, one 70 × 35
 - UK edition: 94 × 18 and 70 × 18 PSE, one 63 × 38 CLS
 - Good to know: For indoors or a dry, covered patio, not for rain. The stools are for sitting, one person each, not for standing or climbing on.
+
+## Floating shelf and wall shelf plans
+https://merlinwerlin.github.io/fernandfable-plans/wall-shelf-plans/
+
+### Floating Shelves (Set of 3)
+Three plain, thick-looking shelves with no brackets and no screw heads at the front. Each shelf is a flat hollow box, glued from plywood and pine strips. A square batten is screwed to the wall, and the box slides over it. Two short screws near the wall lock it in place.
+- Page: https://merlinwerlin.github.io/fernandfable-plans/plans/floating-shelves/
+- Buy: https://www.etsy.com/listing/4650698611
+- Size: Three lengths × depth × thickness: US 36 / 27-1/4 / 20 × 7 × 2-3/16 in · AU 900 / 690 / 500 × 180 × 60 mm · UK 900 / 690 / 500 × 180 × 62 mm · EU, DE 900 / 690 / 500 × 180 × 64 mm
+- Skill: Beginner. Straight cuts, glue and wall screws. Many stores cut the plywood for you.
+- Australian edition: 9 mm plywood, 42 mm pine
+- UK edition: 9 mm plywood, 44 mm softwood
+- Good to know: Check your wall first. The plan doesn't suit plasterboard or drywall with no stud where you want the shelf. It gives no figure for what a shelf can carry, because that depends on your wall and your fixing.
+
+### Five-Tier Corner Shelf
+An empty corner turned into five shelves, with two boards, one wide board and only straight cuts.
+- Page: https://merlinwerlin.github.io/fernandfable-plans/plans/corner-shelf/
+- Buy: https://www.etsy.com/listing/4650691344
+- Size: Height × along each wall: US 60 × 11-3/8 × 11-3/8 in · AU 1500 × 288 × 288 mm · UK 1500 × 303 × 303 mm · EU, DE 1500 × 303 × 303 mm
+- Skill: Beginner. Straight cuts, one notch with a jigsaw, glue and screws.
+- Australian edition: 90 × 19 and 285 × 19 mm pine
+- UK edition: 94 × 18 mm softwood and 300 mm timberboard
+- Good to know: Check your walls first. The plan doesn't suit a corner where both walls are plasterboard or drywall and there is no stud nearby. It gives no figure for what the shelf can carry, because that depends on your walls and your fixing.
+
+### Honeycomb Wall Shelves
+Build a set of five honeycomb wall shelves: hexagon frames with neat 30° mitred corners, hung together in a cluster on your wall.
+- Page: https://merlinwerlin.github.io/fernandfable-plans/plans/honeycomb-wall-shelves/
+- Buy: https://www.etsy.com/listing/4638177445
+- Size: Each hexagon: US 22 × 19-1/16 × 5-1/2 in · AU, EU, DE 560 × 485 × 140 mm · UK 560 × 485 × 144 mm. The set of five hung as a cluster: about 1400 × 1212 mm (55 × 47-5/8 in)
+- Skill: Beginner. A sliding mitre saw (or a circular saw and a speed square), a drill, a band clamp, 2 small clamps and a brad nailer (or a hammer and a nail set).
+- Australian edition: 140 × 19 and 42 × 19 dressed pine
+- UK edition: 18 × 144 and 18 × 44 PAR softwood
 
 ## Entryway and key holder plans
 https://merlinwerlin.github.io/fernandfable-plans/entryway-plans/
