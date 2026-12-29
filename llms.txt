@@ -1,6 +1,6 @@
 # Fern & Fable woodworking plans
 
-> 119 step-by-step PDF woodworking plans from an Australian Etsy shop. Every plan has separate US, Australian, UK and European editions, so the cut list uses timber sold in that country.
+> 124 step-by-step PDF woodworking plans from an Australian Etsy shop. Every plan has separate US, Australian, UK and European editions, so the cut list uses timber sold in that country.
 
 ## Start here
 - [All plans with sizes, skill level and timber](https://merlinwerlin.github.io/fernandfable-plans/facts.txt)
@@ -23,7 +23,7 @@
 - [DIY clothesline and airer plans](https://merlinwerlin.github.io/fernandfable-plans/clothesline-plans/): Woodworking plans for drying washing: a fold-down wall airer, a Y-post clothesline, a timber hoist, a pergola clothesline and an old-fashioned post clothesline.
 - [DIY bed and bedroom plans](https://merlinwerlin.github.io/fernandfable-plans/bed-plans/): Woodworking plans for the bedroom: a floating king bed, a queen bed with bookcase headboard, a Montessori floor bed, a daybed, an end-of-bed bench and a wall jewelry organizer.
 - [Living room and home furniture plans](https://merlinwerlin.github.io/fernandfable-plans/furniture-plans/): Woodworking plans for the home: a trestle desk, monitor stand with drawer, folding low table, stacking stools, coffee and side tables, bookcases and wood slat wall art.
-- [Floating shelf and wall shelf plans](https://merlinwerlin.github.io/fernandfable-plans/wall-shelf-plans/): Woodworking plans for wall shelves: a set of three floating shelves with a table for other lengths, a five-tier corner shelf and honeycomb wall shelves.
+- [Floating shelf and wall shelf plans](https://merlinwerlin.github.io/fernandfable-plans/wall-shelf-plans/): Woodworking plans for wall shelves: floating shelves, a corner shelf, honeycomb shelves, tilted book boxes, slatted shelves and wall plant shelves.
 - [Entryway and key holder plans](https://merlinwerlin.github.io/fernandfable-plans/entryway-plans/): Woodworking plans for the entryway: a house-shaped key holder shelf, a slatted key holder panel with mail box, a round mirror shelf with key pegs, a stacking shoe rack and an umbrella stand.
 - [Kitchen woodworking plans](https://merlinwerlin.github.io/fernandfable-plans/kitchen-plans/): Woodworking plans for the kitchen: a striped knife block, a magnetic knife rail with shelf, a magnetic knife block, a coffee bar cabinet, a rolling kitchen island and a corner banquette.
 - [Pet furniture plans](https://merlinwerlin.github.io/fernandfable-plans/pet-furniture-plans/): Woodworking plans for pet owners: a window catio, a hidden litter box cabinet, pet steps for the bed, an outdoor dog bed with a shade roof, a rabbit hutch with run and a side table with a cat nook.

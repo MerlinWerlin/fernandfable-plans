@@ -1,6 +1,6 @@
 # Fern & Fable woodworking plans: facts
 
-119 digital PDF plans sold on Etsy (https://www.etsy.com/shop/fernfableau). No physical item is shipped. Prices are on Etsy.
+124 digital PDF plans sold on Etsy (https://www.etsy.com/shop/fernfableau). No physical item is shipped. Prices are on Etsy.
 Every plan has separate US, Australian, UK and European editions with cut lists for local timber. Product pictures are AI renderings of the finished designs.
 
 ## DIY record storage plans
@@ -1024,6 +1024,56 @@ Build a set of five honeycomb wall shelves: hexagon frames with neat 30° mitred
 - Skill: Beginner. A sliding mitre saw (or a circular saw and a speed square), a drill, a band clamp, 2 small clamps and a brad nailer (or a hammer and a nail set).
 - Australian edition: 140 × 19 and 42 × 19 dressed pine
 - UK edition: 18 × 144 and 18 × 44 PAR softwood
+
+### Tilted Book Boxes (Set of 3)
+Three open wooden boxes hang on a slant, so the books lean by themselves. No bookends, and a wall that looks like somebody thought about it.
+- Page: https://merlinwerlin.github.io/fernandfable-plans/plans/tilted-book-boxes/
+- Buy: https://www.etsy.com/listing/4650864018
+- Size: Width × height × depth. Large box (2): US 14 × 14 × 7-1/4 in · AU 360 × 360 × 184 mm · UK, EU, DE 360 × 360 × 200 mm. Small box (1): US 12 × 12 × 7-1/4 in · AU 300 × 300 × 184 mm · UK, EU, DE 300 × 300 × 200 mm. Whole group on the wall: about 951 × 915 mm (37-3/16 × 36-1/8 in)
+- Skill: Beginner. All cuts are straight and square. One weekend, with drying in between. A helper holds the boxes when you hang them.
+- Australian edition: 184 × 19 mm pine
+- UK edition: 200 × 18 mm pine board
+- Good to know: On a hollow wall with no studs, the boxes are only for a few light books. The plan has a page on timber stud, brick and hollow walls. Not for a place above a bed or where children climb.
+
+### Black Diamond Plant Shelf
+A flat black diamond on the wall, with three wooden shelves for your plants. The middle shelf reaches out to one side, so it looks a little off balance on purpose.
+- Page: https://merlinwerlin.github.io/fernandfable-plans/plans/black-diamond-plant-shelf/
+- Buy: https://www.etsy.com/listing/4650864612
+- Size: Width × height × depth, with the shelves: US 41-3/16 × 38-3/16 × 7 in · AU 1037 × 962 × 178 mm · UK 1037 × 962 × 180 mm · EU, DE 1037 × 962 × 176 mm. For pots with saucers up to 13 cm (5 in) wide
+- Skill: Beginner. Straight cuts, plus six small blocks cut at 45°. One weekend of work, and a few days for the paint to dry. A helper holds the shelf when you hang it.
+- Australian edition: 64 × 19 mm and 140 × 19 mm pine
+- UK edition: 69 × 18 mm and 144 × 20.5 mm softwood
+- Good to know: It needs two wooden studs or a brick or concrete wall. On a hollow wall with no studs it is only for a few small, light pots. Not for a place above a bed or where children climb.
+
+### Tall Plant Shelf
+Six oak-coloured shelves stick out left and right in turn from two dark uprights. It gives your plants a whole wall but takes hardly any floor.
+- Page: https://merlinwerlin.github.io/fernandfable-plans/plans/tall-post-plant-shelf/
+- Buy: https://www.etsy.com/listing/4650865708
+- Size: Width × height × depth: US 30-1/4 × 67 × 8 in · AU 770 × 1700 × 203 mm · UK 770 × 1700 × 218 mm · EU, DE 770 × 1700 × 220 mm. For pots with a saucer up to 15 cm (5-1/2 in) wide
+- Skill: Beginner. Only straight cuts. One weekend of work, plus time for glue and varnish to dry. A helper is needed when you put the shelves in and when you hang the shelf.
+- Australian edition: 184 × 19 mm and 42 × 19 mm pine
+- UK edition: 200 × 18 mm furniture board and 44 × 18 mm softwood
+- Good to know: It needs a wooden stud for one upright, or a brick or concrete wall. Metal studs don't count, and it suits small pots, not big heavy ones. Not for a place above a bed or where children climb.
+
+### Stepped Slat Shelf
+Seven dark wooden slats climb the wall in even steps, and three honey-coloured shelves of different lengths sit in front of them. A nice place for small plants, a few books and a favourite mug.
+- Page: https://merlinwerlin.github.io/fernandfable-plans/plans/stepped-slat-shelf/
+- Buy: https://www.etsy.com/listing/4650866296
+- Size: Width × height × depth: US 25-1/2 × 42-1/2 × 8 in · AU 644 × 1090 × 203 mm · UK 643 × 1090 × 162 mm · EU, DE 645 × 1090 × 190 mm. For small plants on saucers up to 13 cm (5 in) wide
+- Skill: Beginner. Only straight cuts. One weekend of work, plus time for glue and varnish to dry. A helper is needed when you join the parts and when you hang the shelf.
+- Australian edition: 184 × 19 mm and 42 × 19 mm pine
+- UK edition: 144 × 20.5 mm and 44 × 18 mm softwood
+- Good to know: It needs one wooden stud or a brick or concrete wall. On a hollow wall with no stud in the right place it is only for small, light things. Not for a place above a bed or where children climb.
+
+### Two Boxes on Slats Wall Shelf
+Two open boxes hook into each other on five dark wooden slats. One is closed at the left, the other at the right, and three wooden pegs at the bottom take your keys. Nice by the front door, in a hallway or over a sideboard.
+- Page: https://merlinwerlin.github.io/fernandfable-plans/plans/slat-loop-shelf/
+- Buy: https://www.etsy.com/listing/4650873543
+- Size: Width × height × depth: US 33 × 35-1/2 × 8 in · AU 842 × 900 × 202 mm · UK 838 × 900 × 162 mm · EU, DE 842 × 900 × 190 mm
+- Skill: Beginner. Only straight cuts. One weekend of work, plus time for glue and varnish to dry. A helper is needed when you join the parts and when you hang the shelf.
+- Australian edition: 184 × 19 mm and 30 × 18 mm pine
+- UK edition: 144 × 20.5 mm and 34 × 18 mm softwood
+- Good to know: It needs one wooden stud or a brick or concrete wall. The pegs are for keys, and they stick out about 6 cm (2-1/2 in), so keep it away from where people brush past. Not for a place above a bed or where children climb.
 
 ## Entryway and key holder plans
 https://merlinwerlin.github.io/fernandfable-plans/entryway-plans/
