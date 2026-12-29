@@ -1,0 +1,33 @@
+# Fern & Fable woodworking plans
+
+> 115 step-by-step PDF woodworking plans from an Australian Etsy shop. Every plan has separate US, Australian, UK and European editions, so the cut list uses timber sold in that country.
+
+## Start here
+- [All plans with sizes, skill level and timber](https://merlinwerlin.github.io/fernandfable-plans/facts.txt)
+- [Woodworking plans in Australian timber sizes](https://merlinwerlin.github.io/fernandfable-plans/australian-woodworking-plans/)
+- [Woodworking plans in UK timber sizes](https://merlinwerlin.github.io/fernandfable-plans/uk-woodworking-plans/)
+- [Timber sizes compared: US, Australia, UK and Europe](https://merlinwerlin.github.io/fernandfable-plans/timber-sizes-compared/)
+- [Record shelf size guide and calculator](https://merlinwerlin.github.io/fernandfable-plans/record-shelf-size-guide/)
+- [Beginner plans](https://merlinwerlin.github.io/fernandfable-plans/beginner-woodworking-plans/)
+
+## Plans by type
+- [DIY record storage plans](https://merlinwerlin.github.io/fernandfable-plans/record-storage-plans/): Woodworking plans for record storage: towers, crates, consoles, racks and stands for vinyl LPs.
+- [Garden and outdoor woodworking plans](https://merlinwerlin.github.io/fernandfable-plans/garden-plans/): Woodworking plans for the garden: benches, a hexagon picnic table, planters, a raised bed with mesh lid, a hanging basket tree, a patio umbrella planter box, a fire pit table lid, a porch post table, a rainwater tank screen, a small greenhouse, barrel-style planter tubs, outdoor kitchen benches, log store and bin store.
+- [Fence, gate, letterbox and window box plans](https://merlinwerlin.github.io/fernandfable-plans/fence-gate-window-box-plans/): Woodworking plans for the front of the house: a picket fence with arched gate, a Z-brace garden gate, two wooden letterboxes (mailboxes), a wooden front for a brick mailbox, window flower boxes, fixed shutters and shutters that close.
+- [Bird house, feeder and beehive plans](https://merlinwerlin.github.io/fernandfable-plans/bird-house-beehive-plans/): Woodworking plans for garden wildlife: a set of three nest boxes, a bird feeding table, a bird feeding station and a backyard beehive.
+- [Bird bath plans](https://merlinwerlin.github.io/fernandfable-plans/bird-bath-plans/): Woodworking plans for bird bath stands: a slatted pedestal, a flower box with a bird bath in the middle and a set of three posts at different heights. You build the wooden part and add a bought bowl.
+- [Chicken coop, duck house and aviary plans](https://merlinwerlin.github.io/fernandfable-plans/chicken-coop-aviary-plans/): Woodworking plans for backyard birds: a chicken coop with run for three hens, a duck house for four ducks and a walk-in aviary for finches and canaries.
+- [Sandpit, mud kitchen and cubby house plans](https://merlinwerlin.github.io/fernandfable-plans/outdoor-play-plans/): Woodworking plans for backyard play: a boat sandpit with a cover, a mud kitchen, a cubby house with sandpit and an outdoor chalkboard for the fence.
+- [Workbench and workshop plans](https://merlinwerlin.github.io/fernandfable-plans/workbench-plans/): Woodworking plans for the workshop: a solid workbench with a vise, a fold-down wall workbench, a rolling router table cabinet, a miter saw station, a rolling table saw bench, a downdraft sanding table, folding sawhorses and clamp racks.
+- [Garage and shed storage plans](https://merlinwerlin.github.io/fernandfable-plans/garage-shed-plans/): Woodworking plans for garage and shed storage: a rack for twelve storage tubs, a bike wall hanger, a bike shelter, a fishing rod rack, a surfboard rack, a slim garden tool locker, a lean-to tool shed, a garden tool cart and cargo drawers for a van or SUV.
+- [DIY clothesline and airer plans](https://merlinwerlin.github.io/fernandfable-plans/clothesline-plans/): Woodworking plans for drying washing: a fold-down wall airer, a Y-post clothesline, a timber hoist, a pergola clothesline and an old-fashioned post clothesline.
+- [DIY bed and bedroom plans](https://merlinwerlin.github.io/fernandfable-plans/bed-plans/): Woodworking plans for the bedroom: a floating king bed, a queen bed with bookcase headboard, a Montessori floor bed, a daybed, an end-of-bed bench and a wall jewelry organizer.
+- [Living room and home furniture plans](https://merlinwerlin.github.io/fernandfable-plans/furniture-plans/): Woodworking plans for the home: a trestle desk, monitor stand with drawer, folding low table, stacking stools, coffee and side tables, bookcases and wall shelves.
+- [Entryway and key holder plans](https://merlinwerlin.github.io/fernandfable-plans/entryway-plans/): Woodworking plans for the entryway: a house-shaped key holder shelf, a slatted key holder panel with mail box, a round mirror shelf with key pegs, a stacking shoe rack and an umbrella stand.
+- [Kitchen woodworking plans](https://merlinwerlin.github.io/fernandfable-plans/kitchen-plans/): Woodworking plans for the kitchen: a striped knife block, a magnetic knife rail with shelf, a magnetic knife block, a coffee bar cabinet, a rolling kitchen island and a corner banquette.
+- [Pet furniture plans](https://merlinwerlin.github.io/fernandfable-plans/pet-furniture-plans/): Woodworking plans for pet owners: a window catio, a hidden litter box cabinet, pet steps for the bed, an outdoor dog bed with a shade roof, a rabbit hutch with run and a side table with a cat nook.
+- [Vinyl record crate and bin plans](https://merlinwerlin.github.io/fernandfable-plans/record-crate-plans/): Woodworking plans for wooden record crates and LP bins: a stacking set of three, a flip-through stand, a V-shaped rack and a tilted cubby.
+- [Record player stand plans](https://merlinwerlin.github.io/fernandfable-plans/record-player-stand-plans/): Woodworking plans for record player stands with vinyl storage underneath: a console, an X-leg table, a flip-bin stand and a long hi-fi bench.
+
+## Shop
+- [Fern & Fable on Etsy](https://www.etsy.com/shop/fernfableau)
