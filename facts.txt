@@ -1,6 +1,6 @@
 # Fern & Fable woodworking plans: facts
 
-133 digital PDF plans sold on Etsy (https://fernfableau.etsy.com). No physical item is shipped. Prices are on Etsy.
+142 digital PDF plans sold on Etsy (https://fernfableau.etsy.com). No physical item is shipped. Prices are on Etsy.
 Every plan has separate US, Australian, UK and European editions with cut lists for local timber. Product pictures are AI renderings of the finished designs.
 
 ## DIY record storage plans
@@ -949,8 +949,18 @@ A bedside table with a drawer for you and a round-doored den for the cat. This i
 - UK edition: Sizes sold in the UK
 - Good to know: Measure your cat asleep before you buy the wood: the den takes a seat pad of about 40 × 40 cm (16 × 16 in), not included. Let the finish dry until the smell is gone before the cat goes in. You need a jigsaw and a pocket-hole jig.
 
-## Living room and home furniture plans
-https://merlinwerlin.github.io/fernandfable-plans/furniture-plans/
+## DIY coffee table and side table plans
+https://merlinwerlin.github.io/fernandfable-plans/coffee-side-table-plans/
+
+### Slat-End Coffee Table
+A chunky low coffee table with slatted ends. Four thick boards make the top, six uprights stand in a row at each end, and thin slats make an open shelf for books and a basket.
+- Page: https://merlinwerlin.github.io/fernandfable-plans/plans/slat-end-coffee-table/
+- Buy: https://fernfableau.etsy.com/listing/4653020160
+- Size: Length × width × height: US 47 × 22-3/4 × 16-1/2 in · AU 1190 × 575 × 420 mm · UK 1190 × 575 × 423 mm · EU, DE 1190 × 575 × 423 mm
+- Skill: Beginner. Straight cuts and careful drilling. One weekend of work, plus time for glue, stain and varnish to dry. A helper is needed for a few minutes, to turn the table over.
+- Australian edition: 140 × 35, 90 × 45, 42 × 42 and 64 × 19 pine
+- UK edition: 140 × 38, 89 × 38, 44 × 44 and 69 × 18 timber
+- Good to know: The top has narrow gaps between its boards, about 5 mm (1/4 in), so wipe up a spilled drink soon. You need a drill/driver and four clamps.
 
 ### Waterfall Coffee Table
 Build a chunky two-tone coffee table from standard framing timber, with not one screw on show.
@@ -960,14 +970,25 @@ Build a chunky two-tone coffee table from standard framing timber, with not one 
 - Australian edition: 8 × 2.4 m lengths of 90 × 45 mm MGP10 pine
 - UK edition: 8 × 2.4 m lengths of 47 × 100 mm regularised timber, 1000 × 450 × 450 mm
 
-### Leaning Bookcase
-Build a tall leaning bookcase from ten standard boards. Four shelves step back as they go up, from a deep bottom shelf for big hardbacks to a slim top shelf, so it looks light against the wall but holds a real library. It is glued and clamped like proper furniture, with screws added only where they earn their place (the shelf-carrying side rungs get glue and screws), and not one screw head shows. A front rail on every shelf and side rungs in the frames hide every cut end.
-- Page: https://merlinwerlin.github.io/fernandfable-plans/plans/leaning-bookcase/
-- Buy: https://fernfableau.etsy.com/listing/4616151916
-- Size: 32-3/4 × 21-5/8 × 73-1/2 in (820 × 543–554 × 1838–1845 mm, depending on edition)
-- Skill: Confident beginner. You need a mitre saw (or circular saw), a handsaw or jigsaw, a drill with two extra-long bits and 4 clamps. No pocket-hole jig or table saw.
-- Australian edition: Ten 2.4 m lengths of 90 × 45 mm MGP10 pine
-- UK edition: Ten 2.4 m lengths of 38 × 89 mm CLS
+### Chabudai Folding Low Table
+Build a round Japanese floor table that folds away. A chabudai is the low table you sit around on cushions. This one stands on 4 square legs that click open, then fold flat under the top, so it slides behind a door or under a bed.
+- Page: https://merlinwerlin.github.io/fernandfable-plans/plans/chabudai-low-table/
+- Buy: https://fernfableau.etsy.com/listing/4646546891
+- Size: Ø 36 × 13 in (US) · Ø 900 × 330 mm (AU, UK, EU, DE)
+- Skill: Beginner. A jigsaw or a router, a saw, a drill with a long driver bit and 4 F-clamps.
+- Australian edition: Half a 2400 × 1200 sheet of 18 mm plywood, one 2.4 m length of 42 × 42 DAR pine
+- UK edition: Half a 2440 × 1220 sheet of 18 mm plywood, one length of 34 × 34 planed timber
+- Good to know: You need 4 locking folding table-leg brackets, sold online. The plan tells you what to check before you buy.
+
+### Leaning Book Side Table
+A small side table with a shelf for your books. Two ends lean towards each other, the top sits flat on them, and a low shelf runs in between. It fits beside a sofa, an armchair or a bed.
+- Page: https://merlinwerlin.github.io/fernandfable-plans/plans/leaning-book-table/
+- Buy: https://fernfableau.etsy.com/listing/4653027091
+- Size: Top length × depth × height: US 16-1/2 × 15-1/4 × 22 in · AU 420 × 405 × 560 mm · UK 420 × 400 × 560 mm · EU, DE 420 × 400 × 560 mm
+- Skill: Beginner who has used a circular saw before. One weekend of work, plus time for glue, stain and varnish to dry. A helper is needed for a few minutes, to hold the ends while the shelf goes in. The 19 screws are all the same size.
+- Australian edition: 405 mm panels and 90 × 35 pine
+- UK edition: 400 mm boards and 89 × 38 timber
+- Good to know: You need a circular saw that tilts to 10 degrees; a jigsaw with a tilting base works too. Books up to about 330 mm (13 in) tall fit on the shelf.
 
 ### Cross-Panel Side Table
 Build a modern side table from one half sheet of birch plywood. Two identical plywood webs, each with two parallel 45° bevels and a cross-lap slot, slide together in an X between a square base and top. Four small pine cleats hold the X; the table is glued, with 4 screws hidden under the base, so nothing shows.
@@ -977,6 +998,38 @@ Build a modern side table from one half sheet of birch plywood. Two identical pl
 - Skill: Confident beginner. You need a circular saw that tilts to 45° with a straight guide, a jigsaw, a chisel and mallet, a drill/driver, four 600 mm (24 in) clamps and a helper for one step. No table saw: the yard rips the 4 pine triangles (or use ready-made triangle moulding of that size where your store has it).
 - Australian edition: A 1220 × 1220 mm half sheet of 18 mm birch plywood
 - UK edition: A 1220 × 1220 mm half sheet of 18 mm birch plywood
+
+## Living room and home furniture plans
+https://merlinwerlin.github.io/fernandfable-plans/furniture-plans/
+
+### Slat-Door TV Bench
+A long, low TV bench with three bays and one slatted door that slides in front of any of them. One bay has a shelf. The door stands in a simple wooden channel and lifts out for cleaning.
+- Page: https://merlinwerlin.github.io/fernandfable-plans/plans/slat-door-tv-bench/
+- Buy: https://fernfableau.etsy.com/listing/4653027879
+- Size: Length × depth × height: US 66 × 15-5/8 × 20-7/16 in · AU 1700 × 412 × 520 mm · UK 1700 × 409 × 520 mm · EU, DE 1700 × 408 × 520 mm
+- Skill: Beginner with some patience. Straight cuts across wide panels, careful drilling and a few glue-ups. Two weekends of work, plus time for glue, stain and varnish to dry.
+- Australian edition: 405 mm wide pine panels, 285 × 19 and 30 × 12 pine
+- UK edition: 400 mm wide pine boards, 34 × 12 stripwood
+- Good to know: Measure your TV first: every foot has to stand on the top with its whole length, and you fix the TV the way its maker says. The plan gives no figure for how heavy a TV can be. The door covers one bay at a time.
+
+### Stepped Bookcase
+A tall bookcase with five tiers that step from side to side. Medium brown shelves, dark uprights, and a low dark strip at the back of every tier.
+- Page: https://merlinwerlin.github.io/fernandfable-plans/plans/stepped-bookcase/
+- Buy: https://fernfableau.etsy.com/listing/4653029097
+- Size: Width × depth × height: US 34-5/8 × 9-1/4 × 68-1/4 in · AU 880 × 235 × 1734 mm · UK 880 × 250 × 1721 mm · EU, DE 880 × 250 × 1721 mm
+- Skill: Beginner. Straight cuts and careful drilling, and many equal parts. Two weekends of work, with time for glue, stain and varnish to dry. A helper is needed for the last four steps. The bookcase takes 44 pocket screws and 35 long screws, plus 2 or 4 screws for the wall.
+- Australian edition: 235 × 19 and 89 × 19 pine and 70 × 35 framing
+- UK edition: 250 × 18 laminated pine, 94 × 20.5 softwood and 63 × 38 CLS
+- Good to know: It has to be screwed to the wall and is not made to stand on its own. It takes one wooden stud or a masonry wall, not plasterboard or drywall alone and not metal studs. Books up to about 295 mm (11-3/4 in) tall fit. You need a pocket-hole jig.
+
+### Leaning Bookcase
+Build a tall leaning bookcase from ten standard boards. Four shelves step back as they go up, from a deep bottom shelf for big hardbacks to a slim top shelf, so it looks light against the wall but holds a real library. It is glued and clamped like proper furniture, with screws added only where they earn their place (the shelf-carrying side rungs get glue and screws), and not one screw head shows. A front rail on every shelf and side rungs in the frames hide every cut end.
+- Page: https://merlinwerlin.github.io/fernandfable-plans/plans/leaning-bookcase/
+- Buy: https://fernfableau.etsy.com/listing/4616151916
+- Size: 32-3/4 × 21-5/8 × 73-1/2 in (820 × 543–554 × 1838–1845 mm, depending on edition)
+- Skill: Confident beginner. You need a mitre saw (or circular saw), a handsaw or jigsaw, a drill with two extra-long bits and 4 clamps. No pocket-hole jig or table saw.
+- Australian edition: Ten 2.4 m lengths of 90 × 45 mm MGP10 pine
+- UK edition: Ten 2.4 m lengths of 38 × 89 mm CLS
 
 ### Wood Slat Sunset Wall Art
 A warm sunset over two hills, made from fifteen plain wooden slats and three small tins of stain.
@@ -1005,16 +1058,6 @@ Build a trestle desk with a solid board top: two T-foot trestle ends (a foot, tw
 - Skill: Beginner. A mitre saw (or a circular saw), a drill, 2 sawhorses and 4 long clamps. No table saw or pocket-hole jig needed.
 - Australian edition: 90 × 45 untreated pine
 - UK edition: 47 × 100 regularised whitewood
-
-### Chabudai Folding Low Table
-Build a round Japanese floor table that folds away. A chabudai is the low table you sit around on cushions. This one stands on 4 square legs that click open, then fold flat under the top, so it slides behind a door or under a bed.
-- Page: https://merlinwerlin.github.io/fernandfable-plans/plans/chabudai-low-table/
-- Buy: https://fernfableau.etsy.com/listing/4646546891
-- Size: Ø 36 × 13 in (US) · Ø 900 × 330 mm (AU, UK, EU, DE)
-- Skill: Beginner. A jigsaw or a router, a saw, a drill with a long driver bit and 4 F-clamps.
-- Australian edition: Half a 2400 × 1200 sheet of 18 mm plywood, one 2.4 m length of 42 × 42 DAR pine
-- UK edition: Half a 2440 × 1220 sheet of 18 mm plywood, one length of 34 × 34 planed timber
-- Good to know: You need 4 locking folding table-leg brackets, sold online. The plan tells you what to check before you buy.
 
 ### Slatted Bath Bench
 Build a small slatted seat for the bathroom, with a shelf underneath for bottles and towels. Water drips through the gaps between the slats.
@@ -1078,6 +1121,16 @@ Three plain, thick-looking shelves with no brackets and no screw heads at the fr
 - Australian edition: 9 mm plywood, 42 mm pine
 - UK edition: 9 mm plywood, 44 mm softwood
 - Good to know: Check your wall first. The plan doesn't suit plasterboard or drywall with no stud where you want the shelf. It gives no figure for what a shelf can carry, because that depends on your wall and your fixing.
+
+### Bathroom Shelf with Towel Rail
+A small wooden wall shelf for the bathroom. Three shelves for folded towels, jars and a plant, two dark sides, and a round towel rail at the bottom.
+- Page: https://merlinwerlin.github.io/fernandfable-plans/plans/bathroom-towel-shelf/
+- Buy: https://fernfableau.etsy.com/listing/4653028513
+- Size: Width × depth × height: US 22 × 5-1/2 × 25-1/8 in · AU 560 × 140 × 640 mm · UK 560 × 144 × 640 mm · EU, DE 560 × 140 × 640 mm
+- Skill: Beginner. Straight cuts, two holes for the round towel rail and careful drilling. One weekend of work, plus time for glue, stain and varnish to dry. A helper is needed for a few minutes in three of the steps. The shelf takes 16 pocket screws, plus 2 or 4 screws for the wall.
+- Australian edition: 140 × 19 and 64 × 19 pine and a 25 mm dowel
+- UK edition: 144 × 20.5 and 69 × 18 softwood and a 25 mm dowel
+- Good to know: It is varnished wood, not waterproof, so hang it where no water sprays on it and not in the shower. It hangs on one wooden stud or a masonry wall, not on plasterboard or drywall alone and not on metal studs. The rail is for a small towel.
 
 ### Five-Tier Corner Shelf
 An empty corner turned into five shelves, with two boards, one wide board and only straight cuts.
@@ -1151,6 +1204,26 @@ Two open boxes hook into each other on five dark wooden slats. One is closed at 
 ## Entryway and key holder plans
 https://merlinwerlin.github.io/fernandfable-plans/entryway-plans/
 
+### Hall Stand with Bench
+A wooden hall stand for coats, bags and shoes. Five slats against the wall with a dark hook rail and a top shelf, and in front of them a bench with a slatted shoe shelf underneath.
+- Page: https://merlinwerlin.github.io/fernandfable-plans/plans/hall-stand-bench/
+- Buy: https://fernfableau.etsy.com/listing/4653022996
+- Size: Width × depth × height: US 35-1/2 × 16-3/8 × 69-5/8 in · AU 900 × 418 × 1769 mm · UK 900 × 420 × 1768 mm · EU, DE 900 × 415 × 1768 mm
+- Skill: Beginner. Straight cuts only, and careful drilling. Two weekends of work, plus time for glue, stain and varnish to dry. A helper is needed for parts of five steps. It takes 52 pocket screws and 52 wood screws, five hooks, plus 3 or 4 screws for the wall.
+- Australian edition: 140 × 19, 89 × 19, 64 × 19 and 235 × 19 pine
+- UK edition: 144 × 20.5, 94 × 20.5 and 69 × 18 softwood
+- Good to know: It has to be screwed to the wall: one wooden stud or a masonry wall, not plasterboard or drywall alone and not metal studs. Measure your skirting board (baseboard) first; the Etsy listing says which ones it suits. You need a pocket-hole jig.
+
+### Leaning-Leg Console Table
+A narrow console table for the hallway. Two pairs of slanted legs lean apart at the feet, the top is thick, and a long shelf runs through between the legs.
+- Page: https://merlinwerlin.github.io/fernandfable-plans/plans/leaning-leg-console/
+- Buy: https://fernfableau.etsy.com/listing/4653026871
+- Size: Length × depth × height: US 47 × 11-1/4 × 30-3/4 in · AU 1190 × 285 × 780 mm · UK 1190 × 285 × 780 mm · EU, DE 1190 × 285 × 780 mm
+- Skill: Beginner. One slanted cut to learn, straight cuts and careful drilling. One weekend of work, plus time for glue, stain and varnish to dry. A helper is needed for a few minutes, to turn the table over and to fix it to the wall. The 32 screws in two sizes are ordinary wood screws.
+- Australian edition: 140 × 35, 90 × 35 and 90 × 45 pine
+- UK edition: 140 × 38 and 89 × 38 timber
+- Good to know: The table is narrow and tall, so it has to be fixed to the wall with two small brackets. You choose the wall screws to suit your wall. The top has a narrow gap between its two boards, about 5 mm (1/4 in).
+
 ### House-Shaped Key Holder Shelf
 A little wooden house for the wall by your front door. Keys hang on four brass hooks, letters stand behind the lip, and the shelf under the dark slatted roof has room for a small plant or a bowl.
 - Page: https://merlinwerlin.github.io/fernandfable-plans/plans/key-house-shelf/
@@ -1203,6 +1276,16 @@ A slatted wooden umbrella stand for your covered front porch or entryway, with a
 
 ## Kitchen woodworking plans
 https://merlinwerlin.github.io/fernandfable-plans/kitchen-plans/
+
+### Wall Spice Rack
+A narrow spice rack for the kitchen wall. Three shelves with a rail in front, two dark sides with sawn-off corners, and room for 24 jars, eight in a row.
+- Page: https://merlinwerlin.github.io/fernandfable-plans/plans/spice-shelf/
+- Buy: https://fernfableau.etsy.com/listing/4653028211
+- Size: Width × depth × height: US 25 × 3-1/2 × 25-1/8 in · AU 640 × 89 × 642 mm · UK 641 × 94 × 646 mm · EU, DE 640 × 100 × 640 mm
+- Skill: Beginner. Straight cuts, four sawn-off corners and careful drilling. One weekend of work, plus time for glue, stain and varnish to dry. A helper is needed for a few minutes in three of the steps. The rack takes 32 screws in two sizes, plus 2 or 4 screws for the wall.
+- Australian edition: 89 × 19, 42 × 19 and 30 × 12 pine
+- UK edition: 94 × 20.5, 44 × 18 and 21 × 12 softwood
+- Good to know: Measure your jars first, at the lid too: the biggest that fits is 55 × 125 mm in the Australian edition, 60 × 125 mm in the UK and European ones and 2-1/8 × 5 in in the US one. It hangs on one wooden stud or a masonry wall, not on plasterboard or drywall alone and not on metal studs. Not above a cooktop.
 
 ### Striped Knife Block
 A knife block that is good to look at: seven stripes of dark and light wood with slots for six knives, leaning a little toward you.
@@ -1285,6 +1368,16 @@ A little four-poster bed for your cat, with a scalloped cloth top, two tied curt
 - Australian edition: 42 × 42 and 64 × 19 mm pine
 - UK edition: 44 × 44 and 69 × 18 mm softwood
 - Good to know: The cloth top is a roof, not a hammock, so it doesn't suit a cat that climbs on everything. If your cat chews cloth, leave the curtains off. It is not a stool or a step. The cushions are not included.
+
+### Slatted Cat Tent
+A wooden tent for your cat: two slatted sides that lean on each other, a dark ridge on top and a soft cushion inside. It stands on the floor in a living room or bedroom.
+- Page: https://merlinwerlin.github.io/fernandfable-plans/plans/cat-slat-tent/
+- Buy: https://fernfableau.etsy.com/listing/4653022372
+- Size: Width × depth × height: US 26-1/8 × 18 × 24-13/16 in · AU 668 × 460 × 640 mm · UK 668 × 460 × 641 mm · EU, DE 668 × 460 × 642 mm
+- Skill: Beginner. One saw setting for every slanted cut, straight cuts for the rest. One weekend of work, plus time for glue, stain and varnish to dry. A helper is needed when the sides are joined and when the base goes on. The tent takes 12 screws in two sizes.
+- Australian edition: 42 × 42 and 64 × 19 pine
+- UK edition: 44 × 44 and 69 × 18 softwood
+- Good to know: It is made for one cat that likes to lie curled up. Compare the opening with your cat before you buy wood; page 2 of the plan gives its size. You need a saw that turns to 30 degrees and 6 clamps. It is not a dog bed, a step or a stool.
 
 ### Window Catio
 A timber and mesh box for a ground-floor window. The cat steps out over the sill, sits on the floor or one of two shelves, and watches the garden from under a small see-through roof.
