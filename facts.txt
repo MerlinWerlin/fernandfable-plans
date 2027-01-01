@@ -1,6 +1,6 @@
 # Fern & Fable woodworking plans: facts
 
-142 digital PDF plans sold on Etsy (https://fernfableau.etsy.com). No physical item is shipped. Prices are on Etsy.
+143 digital PDF plans sold on Etsy (https://fernfableau.etsy.com). No physical item is shipped. Prices are on Etsy.
 Every plan has separate US, Australian, UK and European editions with cut lists for local timber. Product pictures are AI renderings of the finished designs.
 
 ## DIY record storage plans
@@ -1108,6 +1108,16 @@ A desk station for people who paint models and miniatures. Four open steps keep 
 - Australian edition: One 1200 × 596 mm plywood panel and three strips
 - UK edition: One 1220 × 606 mm plywood panel and three strips
 - Good to know: Measure your desk and your widest bottle first. It takes dropper bottles up to 26 mm (1-1/16 in) and round pots up to 34 mm (1-3/8 in) across. Wider pots stand in the tray.
+
+### Bonsai Bridge Stand
+A low wooden bridge for the bonsai on your sideboard. Nine slats lie across two dark sides, and one round curve is cut out under them.
+- Page: https://merlinwerlin.github.io/fernandfable-plans/plans/bonsai-bridge/
+- Buy: https://fernfableau.etsy.com/listing/4653025002
+- Size: Length × depth × height: US 25 × 10-1/4 × 5-1/4 in · AU 640 × 260 × 131 mm · UK 693 × 260 × 137 mm · EU, DE 620 × 260 × 140 mm
+- Skill: Beginner. Straight cuts and one curve. One weekend of work, plus time for stain, varnish and glue to dry.
+- Australian edition: 140 × 19 and 64 × 19 pine and an 8 mm dowel
+- UK edition: 119 × 20.5 and 69 × 18 planed wood and a 9 mm dowel
+- Good to know: It is for indoors. Bonsai pots drip and water runs through the gaps, so always put a drip tray under the pot. The feet of your pot must be wider than the gaps, which are 8 to 10 mm (5/16 in). You need a jigsaw and three clamps.
 
 ## Floating shelf and wall shelf plans
 https://merlinwerlin.github.io/fernandfable-plans/wall-shelf-plans/
